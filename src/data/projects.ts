@@ -308,6 +308,19 @@ export const projects: Project[] = [
     category: "web apps",
   },
   {
+    name: "DNI protegido",
+    emoji: "🪪",
+    icon: "https://endika.github.io/dni-protegido/favicon.svg",
+    desc: {
+      en: "Protects a photo of a Spanish ID card or passport before you send it: covers the fields the recipient doesn't need, stamps the purpose, recipient and date across it, and adds a signed QR seal to check the copy later. Fully offline: the photo never leaves the phone.",
+      es: "Protege la foto del DNI o del pasaporte antes de enviarla: tapa los datos que no necesita quien la recibe, le pone encima el motivo, el destinatario y la fecha, y añade un sello QR firmado para comprobar la copia después. Todo sin conexión: la foto no sale del móvil.",
+    },
+    url: "https://endika.github.io/dni-protegido/",
+    type: "live",
+    tag: "PWA",
+    category: "web apps",
+  },
+  {
     name: "Zuhaitz",
     emoji: "🌳",
     icon: "https://endika.github.io/zuhaitz/icon-192.png",
