@@ -46,6 +46,17 @@ export const contributions: Contribution[] = [
     state: "open",
   },
   {
+    repo: "vitessio/vitess",
+    emoji: "🐬",
+    stars: 21438,
+    pr: 22172,
+    desc: {
+      en: "A DISTINCT query over a join filtered by an IN subquery crashed vtgate with an index out of range and dropped the client's connection: a column the join gained after planning its offsets was never asked of its inputs.",
+      es: "Una consulta DISTINCT sobre un join filtrado por una subconsulta IN tumbaba vtgate con un índice fuera de rango y cortaba la conexión del cliente: una columna que el join recibía después de planificar sus offsets nunca se pedía a sus entradas.",
+    },
+    state: "open",
+  },
+  {
     repo: "traefik/yaegi",
     emoji: "🐹",
     stars: 8446,
