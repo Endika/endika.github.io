@@ -12,11 +12,17 @@ const p = (name: string, category: string): Project => ({
 });
 
 describe("groupByCategory", () => {
-  it("orders groups by the declared order and preserves item order", () => {
-    const projects = [p("a", "web apps"), p("b", "flipper zero"), p("c", "web apps")];
+  it("orders groups by the declared order and projects by name, ignoring case", () => {
+    const projects = [
+      p("c", "web apps"),
+      p("x", "flipper zero"),
+      p("B", "web apps"),
+      p("a", "web apps"),
+      p("b", "web apps"),
+    ];
     const groups = groupByCategory(projects, ["web apps", "flipper zero"]);
     expect(groups.map((g) => g.category)).toEqual(["web apps", "flipper zero"]);
-    expect(groups[0].projects.map((x) => x.name)).toEqual(["a", "c"]);
+    expect(groups[0].projects.map((x) => x.name)).toEqual(["a", "B", "b", "c"]);
   });
 
   it("appends categories missing from the order list, sorted alphabetically", () => {
