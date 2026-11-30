@@ -23,7 +23,7 @@ describe("nextPref", () => {
 
 describe("isThemePref", () => {
   it("accepts valid values and rejects others", () => {
-    expect(isThemePref("auto")).toBe(true);
+    expect(["light", "dark", "auto"].every(isThemePref)).toBe(true);
     expect(isThemePref("blue")).toBe(false);
     expect(isThemePref(null)).toBe(false);
   });
