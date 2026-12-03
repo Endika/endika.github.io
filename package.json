@@ -11,8 +11,11 @@
     "build": "astro build",
     "preview": "astro preview",
     "test": "vitest run",
+    "test:run": "vitest run",
+    "type:check": "tsc --noEmit",
     "lint": "biome ci .",
-    "format": "biome format --write ."
+    "format": "biome format --write .",
+    "format:check": "biome format ."
   },
   "dependencies": {
     "astro": "^7.4.13"
