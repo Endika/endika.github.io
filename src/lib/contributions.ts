@@ -1,4 +1,4 @@
-export type ContributionState = "open" | "merged" | "closed" | "superseded";
+type ContributionState = "open" | "merged" | "closed" | "superseded";
 
 interface ContributionBase {
   repo: string;

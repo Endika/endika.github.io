@@ -1,4 +1,4 @@
-export type IconKind = "favicon" | "emoji";
+type IconKind = "favicon" | "emoji";
 
 export interface IconState {
   kind: IconKind;

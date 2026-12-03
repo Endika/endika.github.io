@@ -1,4 +1,4 @@
-export type ProjectType = "live" | "repo";
+type ProjectType = "live" | "repo";
 
 export interface Project {
   name: string;
