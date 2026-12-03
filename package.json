@@ -17,7 +17,8 @@
     "lint": "biome ci .",
     "knip": "knip",
     "format": "biome format --write .",
-    "format:check": "biome format ."
+    "format:check": "biome format .",
+    "prepare": "husky"
   },
   "dependencies": {
     "astro": "^7.4.13"
@@ -27,6 +28,7 @@
     "@commitlint/cli": "^21.2.4",
     "@commitlint/config-conventional": "^21.2.3",
     "@vitest/coverage-v8": "^5.1.2",
+    "husky": "^9.1.7",
     "knip": "^6.50.0",
     "typescript": "^7.0.2",
     "vitest": "^5.1.2"
