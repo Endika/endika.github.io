@@ -233,4 +233,15 @@ export const contributions: Contribution[] = [
     },
     state: "open",
   },
+  {
+    repo: "meshtastic/firmware",
+    emoji: "📡",
+    stars: 8681,
+    pr: 12595,
+    desc: {
+      en: "Each ambient LED chip was driven by two copies of the same code, and the notification module reached into the lighting thread to switch it, so at boot the LED stayed dark until the next 30-second refresh. One place now drives the hardware, and the colour is published to whoever listens.",
+      es: "Cada chip de LED ambiental se controlaba con dos copias del mismo código, y el módulo de notificaciones se metía en el hilo de iluminación para encenderlo, así que al arrancar el LED seguía apagado hasta el siguiente refresco de 30 segundos. Ahora un solo sitio controla el hardware, y el color se publica a quien escuche.",
+    },
+    state: "open",
+  },
 ];
