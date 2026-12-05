@@ -600,6 +600,18 @@ export const projects: Project[] = [
     category: "automations",
   },
   {
+    name: "reserva-garaje",
+    emoji: "🅿️",
+    desc: {
+      en: "Command-line tool that books a parking space and your desk on iOffice the instant the booking window opens, picking a space your car really fits by measuring the floor plan. It also watches for cancellations and checks you in on the day. Early: so far run for real up to a dry-run booking.",
+      es: "Herramienta de línea de comandos que reserva plaza de garaje y tu mesa en iOffice en el instante en que se abre el plazo, eligiendo una plaza en la que tu coche cabe de verdad gracias a las medidas del plano. También vigila cancelaciones y te hace el check-in el mismo día. Versión temprana: de momento probada de verdad hasta una reserva de ensayo.",
+    },
+    url: "https://github.com/Endika/reserva-garaje",
+    type: "repo",
+    tag: "tool",
+    category: "automations",
+  },
+  {
     name: "Specster",
     emoji: "👻",
     desc: {
