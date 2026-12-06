@@ -24,6 +24,17 @@ export const contributions: Contribution[] = [
     state: "merged",
   },
   {
+    repo: "DarkFlippers/unleashed-firmware",
+    emoji: "🔓",
+    stars: 22688,
+    pr: 1255,
+    desc: {
+      en: "Opening a saved DESFire card whose Opal, Myki or ITSO file needed a key to read crashed the Flipper, because the parsers read data the card had never sent.",
+      es: "Abrir una DESFire guardada cuyo fichero de Opal, Myki o ITSO pedía clave para leerse colgaba el Flipper, porque los parsers leían datos que la tarjeta nunca había enviado.",
+    },
+    state: "open",
+  },
+  {
     repo: "Next-Flip/Momentum-Firmware",
     emoji: "⚡",
     stars: 9377,
