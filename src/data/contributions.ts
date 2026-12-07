@@ -4,7 +4,7 @@ export const contributions: Contribution[] = [
   {
     repo: "DarkFlippers/unleashed-firmware",
     emoji: "🔓",
-    stars: 22688,
+    stars: 22975,
     pr: 1048,
     desc: {
       en: "The EMV parser took each TLV length straight off the card, so tapping a crafted card wrote past several fixed-size fields and a stack buffer.",
@@ -15,7 +15,7 @@ export const contributions: Contribution[] = [
   {
     repo: "DarkFlippers/unleashed-firmware",
     emoji: "🔓",
-    stars: 22688,
+    stars: 22975,
     pr: 1049,
     desc: {
       en: "A reader writing to the emulated NFC tag at offset 1 shifted the stored payload by a byte and spliced in a stale byte from the previous frame.",
@@ -26,7 +26,7 @@ export const contributions: Contribution[] = [
   {
     repo: "DarkFlippers/unleashed-firmware",
     emoji: "🔓",
-    stars: 22688,
+    stars: 22975,
     pr: 1255,
     desc: {
       en: "Opening a saved DESFire card whose Opal, Myki or ITSO file needed a key to read crashed the Flipper, because the parsers read data the card had never sent.",
@@ -37,7 +37,7 @@ export const contributions: Contribution[] = [
   {
     repo: "DarkFlippers/unleashed-firmware",
     emoji: "🔓",
-    stars: 22688,
+    stars: 22975,
     pr: 1256,
     desc: {
       en: "Opening a SmartRider card whose concession type the parser had no name for crashed the Flipper, because it printed a null string.",
@@ -48,7 +48,7 @@ export const contributions: Contribution[] = [
   {
     repo: "Next-Flip/Momentum-Firmware",
     emoji: "⚡",
-    stars: 9377,
+    stars: 9491,
     pr: 573,
     desc: {
       en: "The same unbounded EMV lengths as the unleashed fix, except here the stack overflow is not compiled out of the release builds the project ships.",
@@ -59,7 +59,7 @@ export const contributions: Contribution[] = [
   {
     repo: "Next-Flip/Momentum-Firmware",
     emoji: "⚡",
-    stars: 9377,
+    stars: 9491,
     pr: 574,
     desc: {
       en: "The Type 4 Tag write fix, ported to the byte-identical copy of the file this firmware carries.",
@@ -70,7 +70,7 @@ export const contributions: Contribution[] = [
   {
     repo: "vitessio/vitess",
     emoji: "🐬",
-    stars: 21438,
+    stars: 21447,
     pr: 22172,
     desc: {
       en: "A DISTINCT query over a join filtered by an IN subquery crashed vtgate with an index out of range and dropped the client's connection: a column the join gained after planning its offsets was never asked of its inputs.",
@@ -81,7 +81,7 @@ export const contributions: Contribution[] = [
   {
     repo: "traefik/yaegi",
     emoji: "🐹",
-    stars: 8446,
+    stars: 8506,
     pr: 1729,
     desc: {
       en: "A constant condition in an if or for statement crashed the interpreter instead of reporting a compile error, taking down any program embedding it.",
@@ -92,7 +92,7 @@ export const contributions: Contribution[] = [
   {
     repo: "traefik/yaegi",
     emoji: "🐹",
-    stars: 8446,
+    stars: 8506,
     pr: 1730,
     desc: {
       en: "Using a package name as a value crashed the interpreter five different ways, and inside a return statement it raised no error at all and ran.",
@@ -103,7 +103,7 @@ export const contributions: Contribution[] = [
   {
     repo: "traefik/yaegi",
     emoji: "🐹",
-    stars: 8446,
+    stars: 8506,
     pr: 1731,
     desc: {
       en: "Every pull request had a red lint job: the pinned linter was built with an older Go than CI installs, so it panicked before reporting anything.",
@@ -115,7 +115,7 @@ export const contributions: Contribution[] = [
   {
     repo: "tobymao/sqlglot",
     emoji: "🧩",
-    stars: 9778,
+    stars: 9847,
     pr: 7969,
     desc: {
       en: "DuckDB was modelled as returning NULL on division by zero, but it follows IEEE 754 and returns inf, so transpiled queries diverged.",
@@ -126,7 +126,7 @@ export const contributions: Contribution[] = [
   {
     repo: "fonttools/fonttools",
     emoji: "🔠",
-    stars: 5317,
+    stars: 5352,
     pr: 4137,
     desc: {
       en: "Instancing a variable font left the BASE table untouched, so instances kept the default baselines and a dangling variation store.",
@@ -137,7 +137,7 @@ export const contributions: Contribution[] = [
   {
     repo: "MatthewKuKanich/FindMyFlipper",
     emoji: "📍",
-    stars: 2237,
+    stars: 2247,
     pr: 144,
     desc: {
       en: "An infinite 2FA loop blocked report fetching: the anisette device identity was partly overwritten with random UUIDs. Behind seven reported issues.",
@@ -148,7 +148,7 @@ export const contributions: Contribution[] = [
   {
     repo: "chearon/dropflow",
     emoji: "📐",
-    stars: 1364,
+    stars: 1365,
     pr: 34,
     desc: {
       en: "A box with position: absolute stayed in normal flow and ignored its insets entirely, the last piece of CSS 2.1 positioning the engine was missing.",
@@ -159,7 +159,7 @@ export const contributions: Contribution[] = [
   {
     repo: "docker/compose",
     emoji: "🐳",
-    stars: 38718,
+    stars: 39306,
     pr: 13992,
     desc: {
       en: "A single directory the user cannot read made compose watch fail to start, so nothing was watched at all: the ignore list is applied to events, never to the walk that registers the watches.",
@@ -170,7 +170,7 @@ export const contributions: Contribution[] = [
   {
     repo: "python/mypy",
     emoji: "🏷️",
-    stars: 20719,
+    stars: 20757,
     pr: 21805,
     desc: {
       en: "A walrus nested inside a condition, as in if cond and (woo := 5) + n, left the variable optional in the branch where the assignment had certainly run.",
@@ -181,7 +181,7 @@ export const contributions: Contribution[] = [
   {
     repo: "pact-foundation/pact-python",
     emoji: "🤝",
-    stars: 688,
+    stars: 689,
     pr: 1669,
     desc: {
       en: "Any exception in a message handler surfaced as error sending request for url: the 200 response line was sent before the handler ran, so the dropped connection looked like a network fault.",
@@ -192,7 +192,7 @@ export const contributions: Contribution[] = [
   {
     repo: "python/mypy",
     emoji: "🏷️",
-    stars: 20719,
+    stars: 20757,
     pr: 21806,
     desc: {
       en: "Calling an abstract staticmethod or classmethod straight off the abstract class raised no error, even though instantiating that same class does.",
@@ -214,7 +214,7 @@ export const contributions: Contribution[] = [
   {
     repo: "docker/compose",
     emoji: "🐳",
-    stars: 38718,
+    stars: 39306,
     pr: 14084,
     desc: {
       en: "Syncing a directory onto a path the image exposes as a symlink aborted the whole watch batch: the archive carried a header for that directory, and the engine refuses to replace a symlink with one.",
@@ -225,7 +225,7 @@ export const contributions: Contribution[] = [
   {
     repo: "pytransitions/transitions",
     emoji: "🔁",
-    stars: 6611,
+    stars: 6606,
     pr: 744,
     desc: {
       en: "Two models on the same async machine shared one state object, so one read the other's nested scope mid-await and resolved a state name that was never registered.",
@@ -236,7 +236,7 @@ export const contributions: Contribution[] = [
   {
     repo: "dolthub/go-mysql-server",
     emoji: "🗃️",
-    stars: 2665,
+    stars: 2664,
     pr: 3960,
     desc: {
       en: "A NOT IN subquery returned rows that three-valued logic excludes as soon as the column had an index, because the lookup and merge plans only compare rows whose keys are equal and never reach the comparison that evaluates to NULL.",
@@ -247,7 +247,7 @@ export const contributions: Contribution[] = [
   {
     repo: "pygments/pygments",
     emoji: "🖍️",
-    stars: 2221,
+    stars: 2228,
     pr: 3316,
     desc: {
       en: "Any << in text that is not Terraform or Crystal opened a heredoc that never ends, so the lexer emitted the rest of the file a second time: the same defect the Ruby lexer had fixed two months earlier, still in the two other copies of the callback.",
@@ -258,7 +258,7 @@ export const contributions: Contribution[] = [
   {
     repo: "meshtastic/firmware",
     emoji: "📡",
-    stars: 8681,
+    stars: 8702,
     pr: 12595,
     desc: {
       en: "Each ambient LED chip was driven by two copies of the same code, and the notification module reached into the lighting thread to switch it, so at boot the LED stayed dark until the next 30-second refresh. One place now drives the hardware, and the colour is published to whoever listens.",
