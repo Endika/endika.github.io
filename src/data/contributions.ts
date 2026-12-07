@@ -57,6 +57,28 @@ export const contributions: Contribution[] = [
     state: "open",
   },
   {
+    repo: "flipperdevices/flipperzero-firmware",
+    emoji: "🐬",
+    stars: 17123,
+    pr: 4547,
+    desc: {
+      en: "The same DESFire crash as the unleashed fix, in the official firmware: the Opal, Myki and ITSO parsers read a file the card had never sent.",
+      es: "El mismo cuelgue con DESFire que en el fix de unleashed, en el firmware oficial: los parsers de Opal, Myki e ITSO leían un fichero que la tarjeta nunca había enviado.",
+    },
+    state: "open",
+  },
+  {
+    repo: "flipperdevices/flipperzero-firmware",
+    emoji: "🐬",
+    stars: 17123,
+    pr: 4548,
+    desc: {
+      en: "The same SLIX crash as the unleashed fix, in the official firmware: the NDEF parser read data the card did not have.",
+      es: "El mismo cuelgue con SLIX que en el fix de unleashed, en el firmware oficial: el parser NDEF leía datos que la tarjeta no tenía.",
+    },
+    state: "open",
+  },
+  {
     repo: "Next-Flip/Momentum-Firmware",
     emoji: "⚡",
     stars: 9491,
