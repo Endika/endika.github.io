@@ -54,7 +54,7 @@ export const contributions: Contribution[] = [
       en: "Opening a SLIX card with no memory blocks, or one declaring an empty NDEF area, crashed the Flipper, because the parser read data that was not there.",
       es: "Abrir una SLIX sin bloques de memoria, o que declaraba vacía su zona NDEF, colgaba el Flipper, porque el parser leía datos que no existían.",
     },
-    state: "open",
+    state: "merged",
   },
   {
     repo: "flipperdevices/flipperzero-firmware",
