@@ -43,7 +43,7 @@ export const contributions: Contribution[] = [
       en: "Opening a SmartRider card whose concession type the parser had no name for crashed the Flipper, because it printed a null string.",
       es: "Abrir una SmartRider con un tipo de tarifa sin nombre en el parser colgaba el Flipper, porque intentaba imprimir una cadena nula.",
     },
-    state: "open",
+    state: "merged",
   },
   {
     repo: "Next-Flip/Momentum-Firmware",
