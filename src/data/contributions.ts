@@ -32,6 +32,17 @@ export const contributions: Contribution[] = [
       en: "Opening a saved DESFire card whose Opal, Myki or ITSO file needed a key to read crashed the Flipper, because the parsers read data the card had never sent.",
       es: "Abrir una DESFire guardada cuyo fichero de Opal, Myki o ITSO pedía clave para leerse colgaba el Flipper, porque los parsers leían datos que la tarjeta nunca había enviado.",
     },
+    state: "merged",
+  },
+  {
+    repo: "DarkFlippers/unleashed-firmware",
+    emoji: "🔓",
+    stars: 22688,
+    pr: 1256,
+    desc: {
+      en: "Opening a SmartRider card whose concession type the parser had no name for crashed the Flipper, because it printed a null string.",
+      es: "Abrir una SmartRider con un tipo de tarifa sin nombre en el parser colgaba el Flipper, porque intentaba imprimir una cadena nula.",
+    },
     state: "open",
   },
   {
