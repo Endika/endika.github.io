@@ -346,6 +346,18 @@ export const projects: Project[] = [
     category: "flipper zero",
   },
   {
+    name: "Deal With It",
+    emoji: "😎",
+    desc: {
+      en: "Harmless random insults for Flipper Zero: fill an entropy bar with OK presses, an IR remote or Sub-GHz signals and watch the insult appear piece by piece.",
+      es: "Insultos aleatorios e inofensivos para Flipper Zero: llena una barra de entropía con pulsaciones de OK, un mando IR o señales Sub-GHz y mira cómo aparece el insulto pieza a pieza.",
+    },
+    url: "https://github.com/Endika/flipper-deal-with-it",
+    type: "repo",
+    tag: "Flipper",
+    category: "flipper zero",
+  },
+  {
     name: "Tutu",
     emoji: "🚗",
     desc: {
