@@ -623,4 +623,16 @@ export const projects: Project[] = [
     tag: "tool",
     category: "dev tools",
   },
+  {
+    name: "tfmutate",
+    emoji: "🧟",
+    desc: {
+      en: "Mutation testing for Terraform modules: it makes small changes to your .tf files, like dropping a validation or flipping a comparison, and runs terraform test against each one. Every change your tests let through points at a behaviour they never check.",
+      es: "Mutation testing para módulos de Terraform: hace pequeños cambios en tus .tf, como quitar una validación o invertir una comparación, y pasa terraform test contra cada uno. Cada cambio que tus tests dejan pasar señala un comportamiento que nunca comprueban.",
+    },
+    url: "https://github.com/Endika/tfmutate",
+    type: "repo",
+    tag: "tool",
+    category: "dev tools",
+  },
 ];
