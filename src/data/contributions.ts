@@ -299,4 +299,15 @@ export const contributions: Contribution[] = [
     },
     state: "open",
   },
+  {
+    repo: "daniqed/flipper-identity",
+    emoji: "🪪",
+    stars: 4,
+    pr: 2,
+    desc: {
+      en: "Reading a DNIe ran out of memory on a Flipper with little free heap: the NFC stack, the crypto plugin and an 8 KB thread stack competed for the same few kilobytes. Now each loads only while it is needed, so the card reads in full, photo included.",
+      es: "Leer un DNIe se quedaba sin memoria en un Flipper con poco heap libre: la pila NFC, el plugin criptográfico y una pila de hilo de 8 KB competían por los mismos pocos kilobytes. Ahora cada uno se carga solo mientras hace falta, así que el carnet se lee entero, foto incluida.",
+    },
+    state: "open",
+  },
 ];
