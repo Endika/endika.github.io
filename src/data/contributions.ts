@@ -57,6 +57,17 @@ export const contributions: Contribution[] = [
     state: "merged",
   },
   {
+    repo: "DarkFlippers/unleashed-firmware",
+    emoji: "🔓",
+    stars: 23117,
+    pr: 1334,
+    desc: {
+      en: "Follow-up to the EMV length fix: ten fixed-width tags, such as dates, currency and counters, were read without checking they were long enough, so a card sending a short value made the parser read past it.",
+      es: "Continuación del fix de longitudes EMV: diez tags de ancho fijo, como fechas, moneda y contadores, se leían sin comprobar que fueran lo bastante largos, así que una tarjeta que enviaba un valor corto hacía que el parser leyera más allá de él.",
+    },
+    state: "open",
+  },
+  {
     repo: "flipperdevices/flipperzero-firmware",
     emoji: "🐬",
     stars: 17239,
