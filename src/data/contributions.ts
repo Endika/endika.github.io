@@ -65,7 +65,7 @@ export const contributions: Contribution[] = [
       en: "Follow-up to the EMV length fix: ten fixed-width tags, such as dates, currency and counters, were read without checking they were long enough, so a card sending a short value made the parser read past it.",
       es: "Continuación del fix de longitudes EMV: diez tags de ancho fijo, como fechas, moneda y contadores, se leían sin comprobar que fueran lo bastante largos, así que una tarjeta que enviaba un valor corto hacía que el parser leyera más allá de él.",
     },
-    state: "open",
+    state: "merged",
   },
   {
     repo: "flipperdevices/flipperzero-firmware",
